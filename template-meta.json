@@ -1,7 +1,8 @@
 {
   "name": "Nogon",
-  "description": "Your own search engine for browsing history, bookmarks and saved pages",
+  "description": "Your own private search engine for the pages you visit and files you keep",
   "category": "Other",
   "image": "https://raw.githubusercontent.com/two-workspaces/nogon/main/icon.svg",
-  "id": "2ed66b02-b3ba-44cd-9fbe-2d8eba36d02f"
+  "id": "2ed66b02-b3ba-44cd-9fbe-2d8eba36d02f",
+  "published": true
 }
