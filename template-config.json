@@ -1,0 +1,49 @@
+{
+ "services": {
+  "afccb0ef-2b10-4c67-a922-4c67534403de": {
+   "icon": "https://raw.githubusercontent.com/two-workspaces/nogon/main/icon.svg",
+   "name": "Nogon",
+   "deploy": {
+    "startCommand": null,
+    "healthcheckPath": "/health",
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10
+   },
+   "source": {
+    "repo": "https://github.com/two-workspaces/nogon",
+    "rootDirectory": null
+   },
+   "variables": {
+    "PORT": {
+     "isOptional": false,
+     "description": "Port Nogon listens on. Do not change.",
+     "defaultValue": "4433"
+    },
+    "NOGON__APP__ACCESS_TOKEN": {
+     "isOptional": false,
+     "description": "Access token, generated for you. Paste it into the web login, the browser extension and the CLI. If you empty it, a generated one from the deploy logs is used instead.",
+     "defaultValue": "${{secret(32, \"abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789\")}}"
+    },
+    "NOGON__SERVER__BASE_URL": {
+     "isOptional": false,
+     "description": "The address you open Nogon at. Change it only when you add a custom domain, e.g. https://search.example.com.",
+     "defaultValue": "https://${{RAILWAY_PUBLIC_DOMAIN}}"
+    }
+   },
+   "networking": {
+    "serviceDomains": {
+     "<hasDomain>:4433": {
+      "port": 4433
+     }
+    },
+    "tcpProxies": {}
+   },
+   "volumeMounts": {
+    "5af18b1d-9397-47ea-b8b9-43b69b71e466": {
+     "mountPath": "/data"
+    }
+   }
+  }
+ },
+ "buckets": {}
+}
