@@ -2,5 +2,6 @@
   "name": "Nogon",
   "description": "Your own search engine for browsing history, bookmarks and saved pages",
   "category": "Other",
-  "image": "https://raw.githubusercontent.com/two-workspaces/nogon/main/icon.svg"
+  "image": "https://raw.githubusercontent.com/two-workspaces/nogon/main/icon.svg",
+  "id": "2ed66b02-b3ba-44cd-9fbe-2d8eba36d02f"
 }
